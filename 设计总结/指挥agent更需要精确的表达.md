@@ -3,7 +3,7 @@
 最近在做一个项目，就是收集开源软件的公开信息，比如license、maintainer信息（在这里我还做了个总结：https://github.com/Devin-DC-Huang/MyDesign/blob/main/%E8%AE%BE%E8%AE%A1%E6%A1%88%E4%BE%8B/agent%E5%9C%A8%E4%B8%9A%E5%8A%A1%E4%B8%AD%E5%BA%94%E7%94%A8%E7%BB%8F%E9%AA%8C.md ）、官网等等。
 
 最近遇到一个问题：当我想严格控制agent的走向时，往往需要对一个概念反复解释，但AI还是会纠结或者误解。
-比如，我已经按照上面maintainer信息的方案，实现了从一个开源软件的maintainer页面上采集信息。这里是一个pytorch社区的maintainer页面：https://docs.pytorch.org/docs/2.15/community/persons_of_interest.html。
+比如，我已经按照上面maintainer信息的方案，实现了从一个开源软件的maintainer页面上采集信息。这里是一个pytorch社区的maintainer页面：https://docs.pytorch.org/docs/2.15/community/persons_of_interest.html 
 最终输出的结果类似下图：
 
 ![](_static/nm-paste-指挥agent更需要精确的表达-20261211-171150-cf01839c.png)
